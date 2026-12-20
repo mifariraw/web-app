@@ -18,10 +18,50 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'MifariRaw',
-  description: '',
+  title: {
+    default: 'MifariRaw',
+    template: '%s | MifariRaw'
+  },
+  
+  description: 'Photography and visual stories. A collection of moments, places and perspectives through many lens.',
+
+  keywords: ['MifariRaw', 'photographer', 'Mihai Rapa', 'photography', 'mifari.raw', 'stdio photography', 'concert photgraphy', 'street photography', 'editorial', 'studio'],
+
+  authors: [{ name: 'Mihai Rapa' }],
+  creator: 'MifariRaw',
+  
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://www.mifairiraw.com',
+    title: 'MifariRaw',
+    description: 'Discover MifariRaw for [core offering/service]. High-quality [industry/product] designed to help you [key benefit].',
+    siteName: 'MifariRaw',
+    images: [
+      {
+        url: '/og-image.jpg', 
+        width: 1200,
+        height: 630,
+        alt: 'MifariRaw Preview',
+      },
+    ],
+  },
+
   icons: {
     icon: '/favicon.png',
+    apple: '/apple-touch-icon.png',
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 };
 

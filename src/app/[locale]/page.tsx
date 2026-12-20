@@ -60,7 +60,6 @@ export default function Home() {
         <div className='w-full hidden lg:block'>
           <Swiper
             onSwiper={setSwiper}
-            centeredSlides
             initialSlide={0}
             slidesPerView={3.25}
             coverflowEffect={{

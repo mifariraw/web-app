@@ -61,7 +61,7 @@ export default function Home() {
           <Swiper
             onSwiper={setSwiper}
             centeredSlides
-            initialSlide={1}
+            initialSlide={0}
             slidesPerView={3.25}
             coverflowEffect={{
               rotate: 0,

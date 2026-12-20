@@ -19,16 +19,16 @@ import { Swiper as SwiperType } from 'swiper/types';
 
 const cardsContent = [
   {
-    title: 'eventsCard',
-    subtitle: '',
-    bgImage: eventsImage,
-    url: 'event'
-  },
-  {
     title: 'concertsCard',
     subtitle: '',
     bgImage: concertsImage,
     url: 'concert'
+  },
+  {
+    title: 'eventsCard',
+    subtitle: '',
+    bgImage: eventsImage,
+    url: 'event'
   },
   {
     title: 'projectsCard',

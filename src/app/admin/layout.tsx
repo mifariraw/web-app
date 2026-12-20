@@ -3,7 +3,7 @@ import AdminPanel from './AdminPanel';
 import { TooltipProvider } from '@components/ui/tooltip'
 
 export const metadata: Metadata = {
-  title: 'Dashboard | MifariRaw',
+  title: 'Dashboard',
   description: '',
 };
 
